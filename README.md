@@ -1,20 +1,16 @@
-## Hi, I'm Kaden
-I'm currently a high school senior, in SoCal. I do research and compete in Cyber Security competitions.
+# Hi, I'm Kaden
 
-Contacts:
-Email: kadenk135@gmail.com
-discord: Ciel6226
-<!--
-**CielManas/CielManas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently a high school senior in SoCal. I do research and compete in cybersecurity competitions.
 
-Here are some ideas to get you started:
+## 🔐 Cybersecurity
+- **CyberPatriot:** 2x National Quarterfinalist, 1x Semifinalist
+- **picoCTF:** Placed **64th out of 1,344** high school teams nationally
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research
+**Calcyaivr Summer Research Internship, Cal Poly Pomona**
+- Researched text-based emotion detection and built a classification model for it
+- Project: [Text-Based-Emotion-Detection](https://github.com/toast-eed/Text-Based-Emotion-Detection)
+
+## 📫 Contact
+- Email: [kadenk135@gmail.com](mailto:kadenk135@gmail.com)
+- Discord: Ciel6226
